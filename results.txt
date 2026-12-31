@@ -1,0 +1,83 @@
+
+=== STEP 1 ===
+GES        2920 events (2920 with magnitude), day 0.69 to 20.89, M -1.09 to 1.85
+Niemz      2900 events (2900 with magnitude), day 0.74 to 12.92, M -1.00 to 2.03
+GES: PGV = 187.75: 772, negative PGV: 5, error = 1e6: 2920, check shots: 19
+
+=== STEP 2 ===
+GES      Mc =   0.2   b = 1.84 +/- 0.05   N = 1097
+         b ranges from 1.31 to 2.36 as Mc goes from -0.1 to 0.8
+Niemz    Mc =  -0.7   b = 1.09 +/- 0.02   N = 1568
+         b ranges from 0.96 to 1.39 as Mc goes from -1.0 to -0.1
+
+Apparent diffusivity D, m^2/s (rough guide; - = too few events)
+stage       GES     Niemz
+3R         0.48      0.75
+4          1.04      0.72
+5          0.81      0.90
+6          0.90      1.18
+7          0.60      0.53
+8          1.94      2.30
+9          1.80      4.06
+10         5.38      6.98
+
+GES 16A with and without the 56-32 sensor:
+  Mc 0.2: working b = 1.95 (N 417), out b = 1.76 (N 661)
+  Mc 0.4: working b = 2.55 (N 194), out b = 2.04 (N 321)
+
+=== STEP 3 ===
+Niemz minus GES: 1451 matched events
+   position spread east/north/depth: 46 / 41 / 38 m
+   magnitude: median -0.82, standard deviation 0.24
+
+=== STEP 4 ===
+
+Resolution (1 = fully resolved)
+                 Mnn     Mee     Mdd     Mne     Mnd     Med
+56-32 only      0.22    0.05    0.98    0.14    0.78    0.84
+78B only        1.00    1.00    1.00    1.00    1.00    1.00
+fibre only      1.00    1.00    1.00    1.00    1.00    1.00
+78B+fibre       1.00    1.00    1.00    1.00    1.00    1.00
+78B+56-32       1.00    1.00    1.00    1.00    1.00    1.00
+all three       1.00    1.00    1.00    1.00    1.00    1.00
+58-32 only      1.00    1.00    1.00    1.00    1.00    1.00
+all four        1.00    1.00    1.00    1.00    1.00    1.00
+
+Uncertainty from noise, % of M0 (NaN = not resolved)
+                 Mnn     Mee     Mdd     Mne     Mnd     Med
+56-32 only       NaN     NaN     NaN     NaN     NaN     NaN
+78B only     2321.55  353.09   10.66  904.64   18.15   13.67
+fibre only      1.70    5.59   10.69    4.32    7.32    7.35
+78B+fibre       1.52    1.98    3.74    0.87    1.44    2.38
+78B+56-32      17.84   25.67    7.69   20.18    9.42   11.64
+all three       1.48    1.77    2.97    0.76    1.18    1.75
+58-32 only     39.30  310.77    3.46   84.18    8.41   27.31
+all four        1.37    1.46    1.61    0.57    0.49    0.48
+
+Recovered ISO / CLVD / DC (%), mean (spread)
+True Double couple: -0 / -0 / 100
+  78B only    exact                3    4    8   (32 61 11)
+  78B only    20 m                -4  -10    9   (32 59 15)
+  78B only    catalogue spread     1    1    7   (33 61 11)
+  78B+fibre   exact               -0    0   97   (2 2 2)
+  78B+fibre   20 m                -2    0   83   (6 16 13)
+  78B+fibre   catalogue spread   -10  -12   54   (17 35 30)
+  all three   exact                0    0   97   (2 2 1)
+  all three   20 m                -1    1   84   (7 14 12)
+  all three   catalogue spread   -11  -11   58   (15 30 26)
+  all four    exact                0    0   98   (1 2 1)
+  all four    20 m                -1    0   83   (8 15 13)
+  all four    catalogue spread    -9  -11   65   (12 26 24)
+True Tensile: 54 / 46 / 0
+  78B only    exact               10   -1   11   (34 57 14)
+  78B only    20 m                 6   -5    9   (34 59 10)
+  78B only    catalogue spread     9   -4   11   (35 57 12)
+  78B+fibre   exact               54   44    2   (1 1 1)
+  78B+fibre   20 m                53   31   15   (5 11 12)
+  78B+fibre   catalogue spread    46    4   27   (25 29 15)
+  all three   exact               54   44    2   (1 1 1)
+  all three   20 m                53   31   16   (5 10 12)
+  all three   catalogue spread    52   10   29   (18 20 17)
+  all four    exact               54   45    1   (1 1 1)
+  all four    20 m                53   34   13   (5 9 12)
+  all four    catalogue spread    51   18   26   (14 18 17)
